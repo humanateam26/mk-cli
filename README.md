@@ -8,7 +8,7 @@
 Claude Code 또는 Codex 창에 이 레포 주소를 붙여 이렇게 입력하세요.
 
 ```
-https://github.com/<계정>/mk-cli 설치해줘
+https://github.com/humanateam26/mk-cli 설치해줘
 ```
 
 중간에 앱 주소를 물어봅니다. 브라우저에서 앱을 열 때 주소창에 보이는 주소(예: `http://서버주소:5173`)를 알려 주세요.
